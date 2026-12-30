@@ -34,8 +34,14 @@ jobs:
           python -m pip install --upgrade pip setuptools
           pip install buildozer cython==0.29.36
 
-      - name: Build APK
-        run: buildozer android debug
+            - name: Build APK
+        env:
+          HOME: /home/runner
+          ANDROID_HOME: /home/runner/.buildozer/android/platform/android-sdk
+          ANDROID_SDK_ROOT: /home/runner/.buildozer/android/platform/android-sdk
+        run: |
+          buildozer android debug
+        
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
