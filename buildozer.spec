@@ -125,7 +125,7 @@ android.permissions = android.permission.READ_MEDIA_AUDIO,android.permission.REA
 #android.ndk_path =
 
 # (str) Android SDK directory (if empty, it will be automatically downloaded.)
-android.sdk_path = /root/.buildozer/android/platform/android-sdk
+#android.sdk_path =
 
 # (str) ANT directory (if empty, it will be automatically downloaded.)
 #android.ant_path =
